@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "PerfumesMASM", "PerfumesMASM.vcxproj", "{D6A8F5E1-4A9B-4B8A-9D32-3A1E8D3B7412}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Win32 = Debug|Win32
+        Release|Win32 = Release|Win32
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {D6A8F5E1-4A9B-4B8A-9D32-3A1E8D3B7412}.Debug|Win32.ActiveCfg = Debug|Win32
+        {D6A8F5E1-4A9B-4B8A-9D32-3A1E8D3B7412}.Debug|Win32.Build.0 = Debug|Win32
+        {D6A8F5E1-4A9B-4B8A-9D32-3A1E8D3B7412}.Release|Win32.ActiveCfg = Release|Win32
+        {D6A8F5E1-4A9B-4B8A-9D32-3A1E8D3B7412}.Release|Win32.Build.0 = Release|Win32
+    EndGlobalSection
+EndGlobal

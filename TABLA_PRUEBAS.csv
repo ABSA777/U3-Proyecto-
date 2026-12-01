@@ -1,0 +1,14 @@
+﻿Prueba,Entrada,Resultado esperado,Resultado obtenido
+Registro válido,FRG-004; Armani Code; 1250.00; 10,Agrega el perfume en el siguiente índice,Correcta: comprobada en ejecución por el usuario
+Registro duplicado,Registrar DIO-001,Rechaza el alta; catálogo sin cambios,Correcta: comprobada en ejecución por el usuario
+Registro con código inválido,DI-001,Rechaza el formato distinto de AAA-999,Correcta: comprobada en ejecución por el usuario
+Búsqueda,CHA-002,"Muestra Bleu de Chanel, $185.00 y 5 unidades",Correcta: comprobada en ejecución por el usuario
+Entrada de mercancía válida,DIO-001; cantidad 5,Existencia pasa de 8 a 13,Correcta: comprobada en ejecución por el usuario
+Entrada que excede el límite,DIO-001; cantidad 93,Rechaza; no supera 100 ni modifica stock,Correcta: comprobada en ejecución por el usuario
+Venta aceptada,DIO-001; cantidad 2,Importe $290.00; stock pasa de 8 a 6; ingresos aumentan $290.00,Correcta: comprobada en ejecución por el usuario
+Venta rechazada,DIO-001; cantidad 9,Rechaza; stock permanece en 8 e ingresos no cambian,Correcta: comprobada en ejecución por el usuario
+Resumen,Opción 6 con inventario inicial,"16 unidades; valor $2,580.00; ingresos de sesión $0.00",Correcta: comprobada en ejecución por el usuario
+Regla adicional,Mostrar inventario inicial,Alerta para CHA-002 (5) y YSL-003 (3); no para DIO-001 (8),Correcta: comprobada en ejecución por el usuario
+Guardado,Opción 7,Escribe el inventario en inventario_perfumes.dat,Correcta: comprobada en ejecución por el usuario
+Carga,Opción 8 después de guardar,Recupera los datos válidos del archivo,Correcta: comprobada en ejecución por el usuario
+Archivo ausente o inválido,Retirar/renombrar el archivo y elegir opción 8,Muestra mensaje de archivo ausente/incompleto/inválido y no reemplaza el catálogo,Correcta: comprobada en ejecución por el usuario
